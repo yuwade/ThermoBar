@@ -4,7 +4,19 @@ ThermoBar 在 macOS 菜单栏实时显示 CPU 和 GPU 温度（°C）。点击�
 
 **兼容性：** 目前仅在 Apple M2 Max 上验证。传感器映射和面板中的芯片名称均针对 M2 Max，其他型号可能显示错误或缺失的读数。需要 macOS 14 或更高版本，不支持 Intel Mac。
 
-## 从源码安装
+## 直接安装（推荐）
+
+**[下载 ThermoBar v1.0.0 安装包（DMG）](https://github.com/yuwade/ThermoBar/releases/download/v1.0.0/ThermoBar-1.0.0-arm64.dmg)** · [版本说明和 SHA-256 校验值](https://github.com/yuwade/ThermoBar/releases/tag/v1.0.0)
+
+无需编译、安装 Xcode 或打开终端。请下载上方的 `.dmg` 文件，不要选 GitHub 自动生成的 Source code 压缩包。
+
+1. 双击打开下载好的 `ThermoBar-1.0.0-arm64.dmg`。
+2. 将 `ThermoBar.app` 拖到同一窗口中的 `Applications`（应用程序）文件夹。拷贝完成后推出磁盘映像。
+3. 在访达「应用程序」中双击打开 ThermoBar。温度显示在屏幕顶部菜单栏，不会弹出主窗口。
+
+**首次打开：** 此版本使用本地临时签名，没有 Apple Developer ID 签名或公证。若 macOS 提示无法验证开发者，请先核实下载来源。仅在确认文件可信且未被篡改时，才按 [Apple 官方说明](https://support.apple.com/zh-cn/102445) 前往「系统设置 → 隐私与安全性」选择「仍要打开」。如果提示应用已损坏或含恶意软件，请停止安装。
+
+## 从源码安装（可选）
 
 1. 在「终端」执行 `xcode-select --install` 安装 Apple 命令行开发工具。如果已经安装，可跳过这一步。
 2. 等待安装完成，在「终端」逐行执行：

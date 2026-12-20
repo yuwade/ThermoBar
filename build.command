@@ -21,6 +21,7 @@ xcrun swiftc "$common[@]" -O Sources/*.swift -o .build/ThermoBar
 xcrun swift -module-cache-path "$cache" Scripts/Icon.swift .build/ThermoBar.iconset
 iconutil -c icns .build/ThermoBar.iconset -o "$app/Contents/Resources/ThermoBar.icns"
 cp Info.plist "$app/Contents/"
+cp LICENSE "$app/Contents/Resources/LICENSE.txt"
 install -m 755 .build/ThermoBar "$app/Contents/MacOS/ThermoBar"
 codesign --force --sign - "$app"
 codesign --verify --strict "$app"
